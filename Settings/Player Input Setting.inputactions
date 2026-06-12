@@ -1,0 +1,54 @@
+{
+    "name": "Player Input Setting",
+    "maps": [
+        {
+            "name": "Player",
+            "id": "98f3b9a0-7d96-404b-bd17-def4b418b95b",
+            "actions": [
+                {
+                    "name": "Change Color",
+                    "type": "Button",
+                    "id": "8944b536-9255-4667-9944-be4c46bca271",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Jump & Rush",
+                    "type": "Button",
+                    "id": "dd3b8ccd-4ffb-4fc1-b854-78e1588db6b2",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "5fe8b934-4ae2-4c1a-addc-f64ceb35c4af",
+                    "path": "<Keyboard>/tab",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Change Color",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "146a4d9f-e35d-482b-b997-c237aab08df5",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Jump & Rush",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
